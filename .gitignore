@@ -1,0 +1,30 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude / AI assistant files — private, not for public repo
+CLAUDE.MD
+MEMORY.md
+.claude/
+
+# Temporary test output files
+test_*.txt
+NUL
+
+# Release zip (keep binaries in GitHub Releases, not in repo)
+*.zip
+
+# Cargo lock is committed for binary crates (recommended)
+# Cargo.lock
